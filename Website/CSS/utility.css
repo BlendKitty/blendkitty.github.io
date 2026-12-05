@@ -2,6 +2,42 @@
 	display: flex;
 	justify-content: center;
 	align-items: center;
+	overflow-y: scroll; /* Vertical scroll */
+}
+
+.leftalign, .rightalign {
+	max-width: 50%;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-auto-rows: min-content;
+	gap: 16px;
+	flex-wrap: wrap;
+	box-sizing: border-box;
+	overflow-y: scroll; /* Vertical scroll */
+}
+
+.leftalign {
+	justify-content: flex-start;
+	align-items: center;
+	margin-right: 16px;
+	margin-left: 0;
+}
+
+.rightalign {
+	justify-content: flex-end;
+	align-items: center;
+	margin-left: 16px;
+	margin-right: 0;
+}
+
+.leftalign iframe, .rightalign iframe {
+	flex: 1 1 calc(50% - 16px);
+	width: 100% !important;
+	max-width: 960px;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border: 0;
+	display: block;
 }
 
 .kewl-button {

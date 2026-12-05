@@ -1,12 +1,12 @@
-const darkmodeBtn = document.getElementById("darkmode-btn");
-
 // Apply the saved mode when the page loads
 if (localStorage.getItem("darkmode") === "true") {
     document.documentElement.classList.add("darkmode");
 }
 
 // Toggle dark mode
-darkmodeBtn.addEventListener("click", () => {
+document.addEventListener("click", () => {
+	const btn = event.target.closest("#darkmode-btn");
+	if (!btn) return;
     document.documentElement.classList.toggle("darkmode");
 
     // Save the current state

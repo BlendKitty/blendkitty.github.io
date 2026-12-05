@@ -1,0 +1,17 @@
+[
+	{
+	"file": "/Blogs/foxybomberdevblog.html",
+	"title": "How do I work on Foxy Bomber?",
+	"image": "/Images/FoxyBomberLogo.png",
+	"desc": "Well... For starters I use GameMaker, and I make lots of messy code...",
+	"tags": ["GameDev", "Foxy Bomber", "GameMaker"]
+	},
+
+	{
+	"file": "stftournamentblog.html",
+	"title": "How I got into a Sonic the Fighters Tournament and ALMOST Won...",
+	"image": "/Images/zeraora.png",
+	"desc": "I mained Honey the Cat btw! I love her so much she's so cute!!!",
+	"tags": ["Gaming", "Sonic the Hedgehog", "Sonic the Fighters", "Fighting Games"]
+	}
+]
