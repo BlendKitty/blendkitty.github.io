@@ -13,6 +13,7 @@ html {
 	background-size: auto 100vh;
 	overflow-x: hidden;
 	cursor: url("../Images/Cursors/cursor_normal.png"), auto;
+	scrollbar-gutter: stable;
 }
 
 html.darkmode {
@@ -106,4 +107,69 @@ input[type="text"], input[type="email"], input[type="password"], textarea, [cont
 	border-radius: 16px;
 	font-family: 'poppinsregular';
 	cursor: url("../Images/Cursors/cursor_select.png"), url("../Images/Cursors/cursor_normal.png"), pointer;
+}
+
+#blog-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(90vw, 480px), 1fr));
+	gap: 16px;
+}
+
+.blog-post {
+	aspect-ratio: 1 / 1;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+}
+
+.blog-post .image {
+	flex: 1;
+	width: 100%;
+	object-fit: contain;
+	align-self: center;
+}
+
+.tag-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	width: 100%;
+	max-width: 500px;
+	margin-inline: auto;
+}
+
+#active-tags {
+	flex-basis: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.tag-chip {
+	background-color: #461079;
+	border: none;
+	color: white;
+	padding: 10px 20px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	margin: 10px;
+	border-radius: 16px;
+	font-family: 'poppinsregular';
+}
+
+#tag-selector {
+	flex: 1;
+	min-width: 150px;
+	background-color: white;
+	border-color: gray;
+	border-radius: 16px;
+	padding: 10px 20px;
+	font-size: 18px;
+	font-family: 'poppinsregular';
+	color: black;
+	cursor: pointer;
+	margin: 0;          /* let the container's gap do the spacing */
 }

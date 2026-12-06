@@ -5,6 +5,13 @@
 	overflow-y: scroll; /* Vertical scroll */
 }
 
+.center-grid {
+	display: grid;
+	justify-content: center;
+	align-items: center;
+	overflow-y: scroll; /* Vertical scroll */
+}
+
 .leftalign, .rightalign {
 	max-width: 50%;
 	display: grid;
@@ -93,4 +100,23 @@ a:active {
 
 .kewl-button a:link {
 	color: rgb(255, 255, 255);
+}
+
+.textinput {
+	background-color: white;
+	border-color: gray;
+	color: black;
+	padding: 10px 20px;
+	text-align: left;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 18px;
+	margin: 10px 5px;
+	cursor: pointer;
+	border-radius: 16px;
+	font-family: 'poppinsregular';
+}
+
+[hidden] {
+	display: none !important;
 }
