@@ -1,6 +1,6 @@
 
 /* The loom of thought entwined within your heart
-Threads through the væin and the damned
+Threads through the vaein and the damned
 Conjoined at the hands
 And it winds
 And it weaves
